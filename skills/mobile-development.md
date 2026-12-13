@@ -27,6 +27,6 @@
 ## Engineering Focus
 
 Building responsive, reliable and maintainable
-cross-platform mobile applications.
+cross-platform mobile applications
 
 [Back to Portfolio](../README.md)
